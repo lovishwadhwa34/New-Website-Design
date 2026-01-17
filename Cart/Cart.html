@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Cart.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">UrbanFlex</div>
+        <nav>
+            <a href="../Main webpage/index.html#home">Home</a>
+            <a href="../Main webpage/index.html#shop">Shop</a>
+            <a href="../Main webpage/index.html#about">About</a>
+            <a href="../Main webpage/index.html#contact">Contact</a>
+        </nav>
+  </header>
+    <div class="container">
+        <h1>Your Shopping Cart</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                    <th>Remove</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items">
+            </tbody>
+        </table>
+        <div class="summary">
+            <div class="total" id="grand-total">Total: $0</div>
+            <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+    <script src="Cart.js"></script>
+</body>
+
+</html>
