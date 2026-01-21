@@ -1,8 +1,15 @@
 let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
 let total = cart.reduce((sum, item) => sum + item.price, 0);
 
 function addToCart(name, price, imgSrc) {
-  cart.push({ name, price, imgSrc, qty: 1 });
+  const existingItem = cart.find(item => item.name === name);
+
+  if (!existingItem) {
+    cart.push({ name, price, imgSrc, qty: 1 });
+  } else {
+    existingItem.qty += 1;
+  }
   total += price;
   localStorage.setItem('cart', JSON.stringify(cart));
 
